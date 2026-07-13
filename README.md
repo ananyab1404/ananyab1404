@@ -1,6 +1,6 @@
 Greetings
 
-i like coding, its honestly a newfound passion and i look forward to becoming better at it
+i like coding and i look forward to becoming better at it
 
 
 
